@@ -1,119 +1,120 @@
-*{
-    margin: 0;
-    padding: 0;
-    font-family: 'Poppins', sans-serif;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
 }
 
-body{
-    background: #222;
-    padding: 20px; /* ছোট স্ক্রিনে যাতে কন্টেইনার গায়ে লেগে না যায় */
+body {
+  background: #222;
+  padding: 20px; /* ছোট স্ক্রিনে যাতে কন্টেইনার গায়ে লেগে না যায় */
 }
 
 /* =====================
    DESKTOP / DEFAULT CSS
    ===================== */
 
-.total{
-    width: 100%;
-    max-width: 470px;
-    background: linear-gradient(135deg, #00feba , #5b548a);
-    color: #fff;
-    margin: 40px auto 0;
-    border-radius: 20px;
-    padding: 40px 35px;
-    text-align: center;
+.total {
+  width: 100%;
+  max-width: 470px;
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  color: #fff;
+  margin: 40px auto 0;
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
 }
 
-.search{
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.search {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-.search input{
-    border: 0;
-    outline: 0;
-    background: #ebfffc;
-    color: #555;
-    padding: 10px 25px;
-    height: 50px;
-    border-radius: 30px;
-    flex: 1;
-    margin-right: 10px;
-    font-size: 18px;
-    min-width: 0; /* ইনপুট বক্স যাতে ওভারফ্লো না করে */
+.search input {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  color: #555;
+  padding: 10px 25px;
+  height: 50px;
+  border-radius: 30px;
+  flex: 1;
+  margin-right: 10px;
+  font-size: 18px;
+  min-width: 0; /* ইনপুট বক্স যাতে ওভারফ্লো না করে */
 }
 
-.search button{
-    border: 0;
-    outline: 0;
-    background: #ebfffc;
-    border-radius: 50%;
-    width: 50px; /* সাইজ কিছুটা ছোট করা হয়েছে যাতে মোবাইল স্ক্রিনে ঠিক থাকে */
-    height: 50px;
-    cursor: pointer;
-    flex-shrink: 0; /* বাটন যাতে চ্যাপ্টা না হয় */
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.search button {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 50px; /* সাইজ কিছুটা ছোট করা হয়েছে যাতে মোবাইল স্ক্রিনে ঠিক থাকে */
+  height: 50px;
+  cursor: pointer;
+  flex-shrink: 0; /* বাটন যাতে চ্যাপ্টা না হয় */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.logo1{
-    width: 16px;
+.logo1 {
+  width: 16px;
 }
 
-.logo2{
-    width: 100%;
-    max-width: 160px;
-    height: auto;
-    margin-top: 30px;
+.logo2 {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  margin-top: 30px;
 }
 
-.temperature{
-    font-size: 4rem;
-    font-weight: 500;
+.temperature {
+  font-size: 4rem;
+  font-weight: 500;
 }
 
-.cityname{
-    font-size: 2rem;
-    font-weight: 400;
-    margin-top: -10px;
+.cityname {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-top: -10px;
 }
 
-.details{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 10px;
-    margin-top: 50px;
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  margin-top: 50px;
 }
 
-.column{
-    display: flex;
-    align-items: center;
-    text-align: left;
+.column {
+  display: flex;
+  align-items: center;
+  text-align: left;
 }
 
-.column img{
-    width: 40px;
-    margin-right: 10px;
+.column img {
+  width: 40px;
+  margin-right: 10px;
 }
 
-.humidity, .wind{
-    font-size: 20px;
+.humidity,
+.wind {
+  font-size: 20px;
 }
 
-.weather{
-    display: none; /* JS এর মাধ্যমে দেখানোর জন্য */
+.weather {
+  display: none; /* JS এর মাধ্যমে দেখানোর জন্য */
 }
 
-.errormsg{
-    text-align: left;
-    margin-left: 15px;
-    font-size: 14px;
-    margin-top: 10px;
+.errormsg {
+  text-align: left;
+  margin-left: 15px;
+  font-size: 14px;
+  margin-top: 10px;
 }
 
 /* =====================
@@ -121,34 +122,35 @@ body{
    ===================== */
 
 @media (max-width: 400px) {
-    .total{
-        padding: 30px 20px;
-    }
+  .total {
+    padding: 30px 20px;
+  }
 
-    .search input{
-        padding: 10px 15px;
-        font-size: 14px;
-        height: 45px;
-    }
+  .search input {
+    padding: 10px 15px;
+    font-size: 14px;
+    height: 45px;
+  }
 
-    .search button{
-        width: 45px;
-        height: 45px;
-    }
+  .search button {
+    width: 45px;
+    height: 45px;
+  }
 
-    .temperature{
-        font-size: 3rem;
-    }
+  .temperature {
+    font-size: 3rem;
+  }
 
-    .details{
-        margin-top: 30px;
-    }
+  .details {
+    margin-top: 30px;
+  }
 
-    .column img{
-        width: 30px;
-    }
-    
-    .humidity, .wind{
-        font-size: 16px;
-    }
+  .column img {
+    width: 30px;
+  }
+
+  .humidity,
+  .wind {
+    font-size: 16px;
+  }
 }
